@@ -1,0 +1,46 @@
+.card {
+font-family: Arial, Helvetica, sans-serif;
+}
+
+.card {
+width: 250px;
+padding: 15px;
+margin: 10px;
+border-radius: 12px;
+background-color: #ffffff;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+text-align: center;
+}
+
+.product-img {
+width: 100%;
+height: auto;
+border-radius: 10px;
+}
+
+.price {
+font-size: 18px;
+font-weight: bold;
+color: #333;
+margin: 8px 0;
+}
+
+.stock {
+display: inline-block;
+padding: 6px 12px;
+border-radius: 8px;
+font-size: 14px;
+margin-top: 8px;
+}
+
+.stock.in {
+background-color: #28a745;
+color: white;
+font-weight: bold;
+}
+
+.stock.out {
+background-color: #dc3545;
+color: white;
+font-weight: bold;
+}
